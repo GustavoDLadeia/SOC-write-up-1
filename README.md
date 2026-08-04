@@ -30,7 +30,7 @@ One of the client's IDS generated an alert indicating the execution of a potenti
 
 A mapping of the alerts generated during the analyzed period was performed, totaling **13,959 activities**.
 
-<img src="images/w-up1.png" width="400">
+<img src="w-up1.png" width="400">
 
 ---
 
@@ -50,7 +50,7 @@ Using searches on the **Username** and **schtask** fields, it was possible to an
 
 To identify a possible use of **LOLBins** for payload downloads, rare events in the **command_line** field were analyzed. The investigation revealed that the user **Haroon** downloaded the malicious executable.
 
-<img src="images/w-up.png" width="500">
+<img src="w-up.png" width="500">
 
 ---
 
